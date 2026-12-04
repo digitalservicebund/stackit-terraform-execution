@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
       - name: Test action
-        uses: ./
+        uses: $/
         with:
           BACKEND_ACCESS_KEY_ID: 'backend_access_key_id'
           BACKEND_SECRET_ACCESS_KEY: 'backend_secret_access_key'
@@ -38,9 +38,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
       - name: Test action
-        uses: ./
+        uses: $/
         with:
           BACKEND_ACCESS_KEY_ID: 'backend_access_key_id'
           BACKEND_SECRET_ACCESS_KEY: 'backend_secret_access_key'
@@ -58,10 +58,10 @@ jobs:
   test-validation:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
       - name: Test action validation
         id: validation
-        uses: ./
+        uses: $/
         with:
           BACKEND_ACCESS_KEY_ID: 'backend_access_key_id'
           BACKEND_SECRET_ACCESS_KEY: 'backend_secret_access_key'
