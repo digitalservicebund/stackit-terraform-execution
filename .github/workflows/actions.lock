@@ -9,7 +9,7 @@ workflows:
         - 'digitalservicebund/setup-terraform@03e7c3d7e8cb325f4e27b43e06e593962987827f'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'digitalservicebund/semantic-release-action@v1.0.2'
+        - 'digitalservicebund/semantic-release-action@v1.0.3'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -31,9 +31,9 @@ dependencies:
         commit: 'sha1-f585438eda2fa77c6f275994b92aeccd86ef3542'
         owner_id: 22455425
         repo_id: 793190080
-    'digitalservicebund/semantic-release-action@v1.0.2':
-        ref: 'v1.0.2'
-        commit: 'sha1-bbaf4074ec1729ce4a2f7be645a845cc4c7b2105'
+    'digitalservicebund/semantic-release-action@v1.0.3':
+        ref: 'v1.0.3'
+        commit: 'sha1-e2804a91a7942ecc15e56c185541f26920d6a056'
         owner_id: 72971514
         repo_id: 1375828617
         uses:
