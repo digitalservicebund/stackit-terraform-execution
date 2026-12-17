@@ -61,7 +61,7 @@ runs:
         } >> "${GITHUB_ENV}"
 
     - name: "Install terraform"
-      uses: digitalservicebund/setup-terraform@03e7c3d7e8cb325f4e27b43e06e593962987827f # v1.4.0
+      uses: digitalservicebund/setup-terraform@47bab83eb0a6850fb70eac1446b0a57043724048 # v1.5.0
 
     - name: "Terraform init"
       working-directory: ${{ inputs.project_directory }}${{ inputs.terraform_module }}
